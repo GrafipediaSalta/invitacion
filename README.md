@@ -1,2 +1,2 @@
 # invitacion
-Invitación mujeres autistas
+Invitación mujeres neurodivergentes
